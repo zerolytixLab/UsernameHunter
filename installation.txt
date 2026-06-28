@@ -1,0 +1,20 @@
+Username Hunter - Linux Installation
+
+# Install System Dependencies
+sudo apt update
+sudo apt install python3 python3-pip python3-venv -y
+
+# Create Virtual Environment
+python3 -m venv venv
+
+# Activate Virtual Environment
+source venv/bin/activate
+
+# Upgrade pip
+pip install --upgrade pip
+
+# Install Requirements
+pip install -r requirements.txt
+
+# Run Tool
+python3 Username-Hunter.py
